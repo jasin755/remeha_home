@@ -1,4 +1,4 @@
-# Remeha Home integration for Home Assistant
+# Remeha Home Fork integration for Home Assistant
 This integration lets you control your Remeha Home thermostats from Home Assistant.
 
 **Before using this integration, make sure you have set up your thermostat in the [Remeha Home](https://play.google.com/store/apps/details?id=com.bdrthermea.application.remeha) app.**
@@ -17,6 +17,7 @@ You can simply log in using the credentials that you would use in the respective
     - Three presets for the three clock programs available in the Remeha Home app.
     When a preset is selected, the integration will automatically switch the climate zone to auto mode to make sure the preset is applied.
 - Each climate zone also exposes the following sensors/switches:
+    - The current status (`Idle`, `ProducingHeat`, `RequestingHeat`, ...)
     - The next schedule setpoint
     - The time at which the next schedule setpoint gets activated
     - The current schedule setpoint
@@ -24,16 +25,18 @@ You can simply log in using the credentials that you would use in the respective
 - Each hot water zone exposes the following sensors:
     - The water temperature
 - Each appliance (CV-ketel) exposes the following sensors:
+    - The current thermal mode
     - The water pressure
 
 ## Installation
 
 ### Install with HACS (recommended)
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=msvisser&repository=remeha_home&category=integration)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jasin755&repository=remeha_home&category=integration)
 
 Do you have [HACS](https://hacs.xyz/) installed?
 Click the button or follow the instructions.
-1. Search integrations for **Remeha Home**
+1. Add `https://github.com/jasin755/remeha_home` as a custom repository of type `Integration`
+1. Search integrations for **Remeha Home Fork**
 1. Click `Install`
 1. Restart Home Assistant
 1. See [Setup](#setup)
@@ -47,7 +50,7 @@ Click the button or follow the instructions.
 1. In Home Assitant click on `Configuration`
 1. Click on `Devices & Services`
 1. Click on `+ Add integration`
-1. Search for and select `Remeha Home`
+1. Search for and select `Remeha Home Fork`
 1. Enter your email address and password
 1. Click "Next"
 1. Enjoy
